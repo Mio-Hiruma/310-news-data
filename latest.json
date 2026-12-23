@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-24",
+  "demo": true,
+  "items": [
+    {
+      "id": "1",
+      "category": "jp",
+      "title": "日本要闻联网测试",
+      "summary": "如果看到这条内容，说明云端数据读取成功。",
+      "source": "310测试数据",
+      "url": ""
+    },
+    {
+      "id": "2",
+      "category": "tokyo",
+      "title": "东京美食联网测试",
+      "summary": "东京美食栏目数据同步测试。",
+      "source": "310测试数据",
+      "url": ""
+    },
+    {
+      "id": "3",
+      "category": "sh",
+      "title": "上海资讯联网测试",
+      "summary": "上海资讯栏目数据同步测试。",
+      "source": "310测试数据",
+      "url": ""
+    },
+    {
+      "id": "4",
+      "category": "shfood",
+      "title": "上海美食联网测试",
+      "summary": "上海美食栏目数据同步测试。",
+      "source": "310测试数据",
+      "url": ""
+    }
+  ]
+}
