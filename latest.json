@@ -1,38 +1,70 @@
 {
   "date": "2026-12-24",
-  "demo": true,
+  "demo": false,
   "items": [
     {
-      "id": "1",
+      "id": "20261224-01",
       "category": "jp",
-      "title": "日本要闻联网测试",
-      "summary": "GitHub自动写入测试：如果看到这条内容，说明连接已成功更新云端测试数据。",
-      "source": "310测试数据",
-      "url": ""
+      "title": "东京京成押上线发生列车脱轨事故",
+      "summary": "12月23日，东京墨田区京成押上线发生列车脱轨事故，5人受伤。日本运输安全委员会已启动调查，搭乘相关线路前建议确认最新运营信息。",
+      "source": "TBS NEWS DIG",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3178373?display=1"
     },
     {
-      "id": "2",
+      "id": "20261224-02",
+      "category": "jp",
+      "title": "JR西日本申请2028年调整票价",
+      "summary": "JR西日本12月23日向国土交通省提出运价调整申请，拟平均上调普通运费等10.4%，计划2028年3月实施。目前并非已经涨价。",
+      "source": "JR西日本",
+      "url": "https://www.westjr.co.jp/press/article/2026/12/23/items/261223_00_kaitei.pdf"
+    },
+    {
+      "id": "20261224-03",
       "category": "tokyo",
-      "title": "东京美食联网测试",
-      "summary": "东京美食栏目数据同步测试。",
-      "source": "310测试数据",
-      "url": ""
+      "title": "东京站Gransta圣诞限定甜品",
+      "summary": "12月23日至25日，东京站Gransta部分店铺推出圣诞限定甜品，其中包括晴王葡萄开心果塔，售价4000日元。限量商品库存以店铺为准。",
+      "source": "JR东日本Cross Station",
+      "url": "https://prtimes.jp/main/html/rd/p/000001225.000082978.html"
     },
     {
-      "id": "3",
+      "id": "20261224-04",
+      "category": "tokyo",
+      "title": "北参道LE BISTRO圣诞晚餐",
+      "summary": "12月24日及25日，北参道餐厅LE BISTRO推出七道菜圣诞晚餐，包含牛菲力配鹅肝，每位含税19800日元。预约及余位请向餐厅确认。",
+      "source": "HUGE餐饮集团",
+      "url": "https://www.huge.co.jp/service/news/20261214140357.html"
+    },
+    {
+      "id": "20261224-05",
       "category": "sh",
-      "title": "上海资讯联网测试",
-      "summary": "上海资讯栏目数据同步测试。",
-      "source": "310测试数据",
-      "url": ""
+      "title": "上海博物馆东馆延长开放时间",
+      "summary": "12月23日至2027年1月3日，上海博物馆东馆开放日延长至21点，20点停止入场，周二闭馆；12月24日晚另有八大山人展线上导赏活动。",
+      "source": "上观新闻／上海博物馆",
+      "url": "https://www.shobserver.cn/sgh/detail?id=4116842"
     },
     {
-      "id": "4",
+      "id": "20261224-06",
+      "category": "sh",
+      "title": "上海启动跨年迎新消费季",
+      "summary": "上海市政府网站12月23日报道，上海将在元旦、春节和元宵期间推出一系列商圈、滨水空间和文化场馆活动，市民可关注各区具体安排。",
+      "source": "上海市人民政府",
+      "url": "https://www.shanghai.gov.cn/nw4411/20261223/d44a7a32ecd54aa585cddd0acf35e2de.html"
+    },
+    {
+      "id": "20261224-07",
       "category": "shfood",
-      "title": "上海美食联网测试",
-      "summary": "上海美食栏目数据同步测试。",
-      "source": "310测试数据",
-      "url": ""
+      "title": "虹桥新天地披萨节",
+      "summary": "12月23日至2027年1月3日，闵行区申长路688号虹桥新天地举办披萨节，多家品牌带来不同口味，并安排大型披萨分享活动，详情以主办方公告为准。",
+      "source": "上海市人民政府英文网站",
+      "url": "https://english.shanghai.gov.cn/en-Shop-MarketsFairs/20261216/130d11d0f0854fe1b3707c8e96c85977.html"
+    },
+    {
+      "id": "20261224-08",
+      "category": "shfood",
+      "title": "静安嘉里中心冬日市集",
+      "summary": "静安嘉里中心冬日市集持续至2027年1月1日，汇集20余个餐饮及生活方式品牌，可关注烘焙、热饮等节日风味。",
+      "source": "上海静安区人民政府",
+      "url": "https://www.jingan.gov.cn/rmtzx/003001/20261207/94e0a41a-f9e7-4be9-932d-46f952c7bccf.html?type=2"
     }
   ]
 }
