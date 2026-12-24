@@ -5,32 +5,32 @@
     {
       "id": "20261224-01",
       "category": "jp",
-      "title": "东京京成押上线发生列车脱轨事故",
-      "summary": "12月23日，东京墨田区京成押上线发生列车脱轨事故，5人受伤。日本运输安全委员会已启动调查，搭乘相关线路前建议确认最新运营信息。",
-      "source": "TBS NEWS DIG",
-      "url": "https://newsdig.tbs.co.jp/articles/-/3178373?display=1"
+      "title": "京成押上线今早全线暂停运营",
+      "summary": "12月23日东京京成押上线发生列车脱轨事故；京成电铁宣布，12月24日首班车起押上至青砥区间暂时停运，直通都营浅草线、京急线的服务也暂停，出行前请查询最新运营信息。",
+      "source": "京成电铁",
+      "url": "https://www.keisei.co.jp/cms/files/keisei/MASTER/0110/VDlry9J7.pdf#page=1"
     },
     {
       "id": "20261224-02",
       "category": "jp",
       "title": "JR西日本申请2028年调整票价",
-      "summary": "JR西日本12月23日向国土交通省提出运价调整申请，拟平均上调普通运费等10.4%，计划2028年3月实施。目前并非已经涨价。",
+      "summary": "JR西日本12月23日向国土交通大臣提交运价调整申请，拟于2028年3月实施，总体平均上调10.4%，普通车票平均上调11.4%；目前尚未实施。",
       "source": "JR西日本",
-      "url": "https://www.westjr.co.jp/press/article/2026/12/23/items/261223_00_kaitei.pdf"
+      "url": "https://www.westjr.co.jp/press/article/2026/12/23/items/261223_00_kaitei.pdf#page=1"
     },
     {
       "id": "20261224-03",
       "category": "tokyo",
-      "title": "东京站Gransta圣诞限定甜品",
-      "summary": "12月23日至25日，东京站Gransta部分店铺推出圣诞限定甜品，其中包括晴王葡萄开心果塔，售价4000日元。限量商品库存以店铺为准。",
+      "title": "东京站Gransta圣诞限定葡萄开心果塔",
+      "summary": "12月23日至25日，东京站改札内地下一层银铃区域的shodai bio nature销售圣诞限定晴王葡萄开心果塔，4号售价4000日元、限量60个，库存以门店为准。",
       "source": "JR东日本Cross Station",
-      "url": "https://prtimes.jp/main/html/rd/p/000001225.000082978.html"
+      "url": "https://prtimes.com/main/html/rd/p/000001225.000082978.html"
     },
     {
       "id": "20261224-04",
       "category": "tokyo",
       "title": "北参道LE BISTRO圣诞晚餐",
-      "summary": "12月24日及25日，北参道餐厅LE BISTRO推出七道菜圣诞晚餐，包含牛菲力配鹅肝，每位含税19800日元。预约及余位请向餐厅确认。",
+      "summary": "12月24日及25日，北参道餐厅LE BISTRO提供圣诞限定晚餐，主打鹅肝、帝王蟹等食材，每位含税19800日元，是否仍有座位请向餐厅确认。",
       "source": "HUGE餐饮集团",
       "url": "https://www.huge.co.jp/service/news/20261214140357.html"
     },
@@ -38,23 +38,31 @@
       "id": "20261224-05",
       "category": "sh",
       "title": "上海博物馆东馆延长开放时间",
-      "summary": "12月23日至2027年1月3日，上海博物馆东馆开放日延长至21点，20点停止入场，周二闭馆；12月24日晚另有八大山人展线上导赏活动。",
+      "summary": "12月23日至2027年1月3日，上海博物馆东馆开放日延长至21点，20点停止入场，周二闭馆；12月24日18:30至20:30（上海时间）还有八大山人展线上导赏。",
       "source": "上观新闻／上海博物馆",
       "url": "https://www.shobserver.cn/sgh/detail?id=4116842"
     },
     {
       "id": "20261224-06",
       "category": "sh",
-      "title": "上海启动跨年迎新消费季",
-      "summary": "上海市政府网站12月23日报道，上海将在元旦、春节和元宵期间推出一系列商圈、滨水空间和文化场馆活动，市民可关注各区具体安排。",
+      "title": "上海跨年迎新季启动，随申GO同步上线",
+      "summary": "上海市政府网站12月23日报道，2027跨年迎新季已揭幕，并同步上线随申GO票根联动官方服务平台，串联文旅、商业及体育等消费场景。",
       "source": "上海市人民政府",
-      "url": "https://www.shanghai.gov.cn/nw4411/20261223/d44a7a32ecd54aa585cddd0acf35e2de.html"
+      "url": "https://www.shanghai.gov.cn/nw4411/20261223/da684306773a4451a511ec1188275302.html?siteId=1"
+    },
+    {
+      "id": "20261224-09",
+      "category": "sh",
+      "title": "上海发布AI创业生态建设实施意见",
+      "summary": "12月23日，上海市政府办公厅公开发布关于加快人工智能驱动创新创业生态建设的实施意见，提出通过空间集聚、专业服务和机制创新，支持AI驱动的初创微型企业（OPC）发展。",
+      "source": "上海市人民政府",
+      "url": "https://www.shanghai.gov.cn/nw12344/20261223/57b7e1f7214842e1b39cb06ede790937.html?siteId=1"
     },
     {
       "id": "20261224-07",
       "category": "shfood",
       "title": "虹桥新天地披萨节",
-      "summary": "12月23日至2027年1月3日，闵行区申长路688号虹桥新天地举办披萨节，多家品牌带来不同口味，并安排大型披萨分享活动，详情以主办方公告为准。",
+      "summary": "12月23日至2027年1月3日，闵行区申长路688号虹桥新天地举办披萨节，汇聚19个披萨品牌，并计划举办大型披萨免费分享活动，具体安排以主办方为准。",
       "source": "上海市人民政府英文网站",
       "url": "https://english.shanghai.gov.cn/en-Shop-MarketsFairs/20261216/130d11d0f0854fe1b3707c8e96c85977.html"
     },
@@ -62,7 +70,7 @@
       "id": "20261224-08",
       "category": "shfood",
       "title": "静安嘉里中心冬日市集",
-      "summary": "静安嘉里中心冬日市集持续至2027年1月1日，汇集20余个餐饮及生活方式品牌，可关注烘焙、热饮等节日风味。",
+      "summary": "静安嘉里中心南广场冬日市集持续至2027年1月1日，汇集20余个餐饮及生活方式品牌，提供烘焙、热饮等节日美食。",
       "source": "上海静安区人民政府",
       "url": "https://www.jingan.gov.cn/rmtzx/003001/20261207/94e0a41a-f9e7-4be9-932d-46f952c7bccf.html?type=2"
     }
