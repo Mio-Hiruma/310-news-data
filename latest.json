@@ -5,10 +5,18 @@
     {
       "id": "20261224-01",
       "category": "jp",
-      "title": "京成押上线今早全线暂停运营",
-      "summary": "12月23日东京京成押上线发生列车脱轨事故；京成电铁宣布，12月24日首班车起押上至青砥区间暂时停运，直通都营浅草线、京急线的服务也暂停，出行前请查询最新运营信息。",
-      "source": "京成电铁",
-      "url": "https://www.keisei.co.jp/cms/files/keisei/MASTER/0110/VDlry9J7.pdf#page=1"
+      "title": "京成押上线仍暂停运营，复旧工作持续",
+      "summary": "12月24日中午，京成押上线脱轨车辆撤离及轨道修复仍在进行，押上至青砥区间尚无恢复运营时间表；出行前请确认京成电铁最新通知。",
+      "source": "FNN",
+      "url": "https://www.fnn.jp/articles/-/1177848"
+    },
+    {
+      "id": "20261224-10",
+      "category": "jp",
+      "title": "日本气象厅发布周末大雪提醒",
+      "summary": "日本气象厅12月24日发布消息，预计12月26日至27日强冷空气来袭，北日本至西日本的日本海沿岸可能出现大雪，山阴至北陆尤其需留意；年末出行请提前确认交通及天气信息。",
+      "source": "日本气象厅",
+      "url": "https://www.jma.go.jp/jma/press/2612/24a/20261224.html"
     },
     {
       "id": "20261224-02",
@@ -19,20 +27,36 @@
       "url": "https://www.westjr.co.jp/press/article/2026/12/23/items/261223_00_kaitei.pdf#page=1"
     },
     {
+      "id": "20261224-11",
+      "category": "tokyo",
+      "title": "韩国COMPOSE COFFEE日本首店新宿开业",
+      "summary": "COMPOSE COFFEE新宿本店12月24日开业，位于歌舞伎町2-19-10，24小时营业；基础款美式咖啡250日元（591毫升），部分奶油拿铁390日元。",
+      "source": "Travel Watch",
+      "url": "https://travel.watch.impress.co.jp/docs/news/2165992.html"
+    },
+    {
       "id": "20261224-03",
       "category": "tokyo",
       "title": "东京站Gransta圣诞限定葡萄开心果塔",
-      "summary": "12月23日至25日，东京站改札内地下一层银铃区域的shodai bio nature销售圣诞限定晴王葡萄开心果塔，4号售价4000日元、限量60个，库存以门店为准。",
+      "summary": "12月23日至25日，东京站改札内地下一层银铃区域的shodai bio nature发售圣诞限定阳光玫瑰葡萄开心果塔，4号售价4000日元、限量60个，库存以门店为准。",
       "source": "JR东日本Cross Station",
       "url": "https://prtimes.com/main/html/rd/p/000001225.000082978.html"
     },
     {
-      "id": "20261224-04",
-      "category": "tokyo",
-      "title": "北参道LE BISTRO圣诞晚餐",
-      "summary": "12月24日及25日，北参道餐厅LE BISTRO提供圣诞限定晚餐，主打鹅肝、帝王蟹等食材，每位含税19800日元，是否仍有座位请向餐厅确认。",
-      "source": "HUGE餐饮集团",
-      "url": "https://www.huge.co.jp/service/news/20261214140357.html"
+      "id": "20261224-12",
+      "category": "sh",
+      "title": "上海豫园灯会将于2027年1月15日亮灯",
+      "summary": "据12月24日报道，2027年上海豫园灯会将于1月15日至2月21日举行，灯会将融入九色鹿等敦煌文化元素；黄浦区同期推出近百项迎新活动。",
+      "source": "人民网上海频道",
+      "url": "https://sh.people.com.cn/n2/2026/1224/c138654-41788413.html"
+    },
+    {
+      "id": "20261224-09",
+      "category": "sh",
+      "title": "上海公布AI创业配套扶持措施",
+      "summary": "上海12月23日发布AI创业生态建设实施意见及配套措施，市政府网站24日报道，符合条件的OPC初创企业可获每月最高5000元、累计最高5万元的AI词元补贴，具体以政策及办理条件为准。",
+      "source": "上海市人民政府／解放日报",
+      "url": "https://www.shanghai.gov.cn/nw4411/20261224/d57285f74323437baf8964857860584c.html"
     },
     {
       "id": "20261224-05",
@@ -43,22 +67,6 @@
       "url": "https://www.shobserver.cn/sgh/detail?id=4116842"
     },
     {
-      "id": "20261224-06",
-      "category": "sh",
-      "title": "上海跨年迎新季启动，随申GO同步上线",
-      "summary": "上海市政府网站12月23日报道，2027跨年迎新季已揭幕，并同步上线随申GO票根联动官方服务平台，串联文旅、商业及体育等消费场景。",
-      "source": "上海市人民政府",
-      "url": "https://www.shanghai.gov.cn/nw4411/20261223/da684306773a4451a511ec1188275302.html?siteId=1"
-    },
-    {
-      "id": "20261224-09",
-      "category": "sh",
-      "title": "上海发布AI创业生态建设实施意见",
-      "summary": "12月23日，上海市政府办公厅公开发布关于加快人工智能驱动创新创业生态建设的实施意见，提出通过空间集聚、专业服务和机制创新，支持AI驱动的初创微型企业（OPC）发展。",
-      "source": "上海市人民政府",
-      "url": "https://www.shanghai.gov.cn/nw12344/20261223/57b7e1f7214842e1b39cb06ede790937.html?siteId=1"
-    },
-    {
       "id": "20261224-07",
       "category": "shfood",
       "title": "虹桥新天地披萨节",
@@ -67,12 +75,12 @@
       "url": "https://english.shanghai.gov.cn/en-Shop-MarketsFairs/20261216/130d11d0f0854fe1b3707c8e96c85977.html"
     },
     {
-      "id": "20261224-08",
+      "id": "20261224-13",
       "category": "shfood",
-      "title": "静安嘉里中心冬日市集",
-      "summary": "静安嘉里中心南广场冬日市集持续至2027年1月1日，汇集20余个餐饮及生活方式品牌，提供烘焙、热饮等节日美食。",
-      "source": "上海静安区人民政府",
-      "url": "https://www.jingan.gov.cn/rmtzx/003001/20261207/94e0a41a-f9e7-4be9-932d-46f952c7bccf.html?type=2"
+      "title": "静安PAC自在烘焙节今日再开",
+      "summary": "12月24日至27日及2027年1月1日至3日，静安区常德路688号PAC商场举办自在烘焙节，超过45个烘焙摊位参与，包含Mercado 505的流心巴斯克蛋糕等美食。",
+      "source": "上海市人民政府英文网站",
+      "url": "https://english.shanghai.gov.cn/en-Shop-MarketsFairs/20261216/6969f884b4284f33950d7949fb382505.html"
     }
   ]
 }
