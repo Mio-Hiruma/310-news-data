@@ -1,86 +1,86 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "demo": false,
   "items": [
     {
-      "id": "20261224-01",
+      "id": "20261225-01",
       "category": "jp",
-      "title": "京成押上线仍暂停运营，复旧工作持续",
-      "summary": "12月24日中午，京成押上线脱轨车辆撤离及轨道修复仍在进行，押上至青砥区间尚无恢复运营时间表；出行前请确认京成电铁最新通知。",
-      "source": "FNN",
-      "url": "https://www.fnn.jp/articles/-/1177848"
+      "title": "日本版DBS儿童保护制度今日启动",
+      "summary": "12月25日，日本《儿童性暴力防止法》正式施行，学校及认可保育机构等将核查相关人员的性犯罪记录；因专用系统延期，初期主要针对新聘人员，以邮寄方式办理。",
+      "source": "共同通信",
+      "url": "https://news.livedoor.com/article/detail/33146621/"
     },
     {
-      "id": "20261224-10",
+      "id": "20261225-02",
       "category": "jp",
-      "title": "日本气象厅发布周末大雪提醒",
-      "summary": "日本气象厅12月24日发布消息，预计12月26日至27日强冷空气来袭，北日本至西日本的日本海沿岸可能出现大雪，山阴至北陆尤其需留意；年末出行请提前确认交通及天气信息。",
-      "source": "日本气象厅",
-      "url": "https://www.jma.go.jp/jma/press/2612/24a/20261224.html"
+      "title": "苹果子公司和微软取得日本天气预报业务许可",
+      "summary": "12月24日，日本气象厅向苹果旗下iTunes公司及微软发放天气预报业务许可，两家公司此前已就许可问题与气象厅沟通并办理手续。",
+      "source": "共同通信",
+      "url": "https://news.livedoor.com/article/detail/33144807/"
     },
     {
-      "id": "20261224-02",
+      "id": "20261225-03",
       "category": "jp",
-      "title": "JR西日本申请2028年调整票价",
-      "summary": "JR西日本12月23日向国土交通大臣提交运价调整申请，拟于2028年3月实施，总体平均上调10.4%，普通车票平均上调11.4%；目前尚未实施。",
-      "source": "JR西日本",
-      "url": "https://www.westjr.co.jp/press/article/2026/12/23/items/261223_00_kaitei.pdf#page=1"
+      "title": "日本推动车站站台安全门加快建设",
+      "summary": "12月24日，日本国土交通省与铁路公司及地方政府召开首次站台安全门建设协调会议，计划通过共享建设进度、经验及难题，推动相关设施提前完成。",
+      "source": "共同通信／熊本日日新闻",
+      "url": "https://www.kumanichi.com/articles/2072554"
     },
     {
-      "id": "20261224-11",
+      "id": "20261225-04",
       "category": "tokyo",
-      "title": "韩国COMPOSE COFFEE日本首店新宿开业",
-      "summary": "COMPOSE COFFEE新宿本店12月24日开业，位于歌舞伎町2-19-10，24小时营业；基础款美式咖啡250日元（591毫升），部分奶油拿铁390日元。",
-      "source": "Travel Watch",
-      "url": "https://travel.watch.impress.co.jp/docs/news/2165992.html"
+      "title": "晴空塔新开夏威夷早午餐店",
+      "summary": "Eggs ’n Things东京Solamachi店于12月22日开业，位于墨田区押上1-1-2东区一层，营业时间9:00至22:00，提供奶油松饼、班尼迪克蛋、蒜香虾等夏威夷风味餐点。",
+      "source": "Eggs ’n Things官网",
+      "url": "https://www.eggsnthingsjapan.com/news/261216.html"
     },
     {
-      "id": "20261224-03",
+      "id": "20261225-05",
       "category": "tokyo",
-      "title": "东京站Gransta圣诞限定葡萄开心果塔",
-      "summary": "12月23日至25日，东京站改札内地下一层银铃区域的shodai bio nature发售圣诞限定阳光玫瑰葡萄开心果塔，4号售价4000日元、限量60个，库存以门店为准。",
-      "source": "JR东日本Cross Station",
-      "url": "https://prtimes.com/main/html/rd/p/000001225.000082978.html"
+      "title": "Qu’il fait bon新宿限定苹果柿子塔明日回归",
+      "summary": "Qu’il fait bon新宿店的开业纪念苹果柿子塔将于12月26日起恢复销售，预计供应至2027年1月下旬；单片1580日元（含税，外带价）。",
+      "source": "Qu’il fait bon官网",
+      "url": "https://www.quil-fait-bon.com/products/qfb-1804"
     },
     {
-      "id": "20261224-12",
+      "id": "20261225-06",
       "category": "sh",
-      "title": "上海豫园灯会将于2027年1月15日亮灯",
-      "summary": "据12月24日报道，2027年上海豫园灯会将于1月15日至2月21日举行，灯会将融入九色鹿等敦煌文化元素；黄浦区同期推出近百项迎新活动。",
-      "source": "人民网上海频道",
-      "url": "https://sh.people.com.cn/n2/2026/1224/c138654-41788413.html"
+      "title": "茸浦大桥计划今日10时通车",
+      "summary": "据12月24日建设方消息，松江区茸浦大桥计划于12月25日10时（上海时间）正式通车，为上海西南部新增越江通道，预计可缩短原有绕行时间约30分钟。",
+      "source": "澎湃新闻",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34778153"
     },
     {
-      "id": "20261224-09",
+      "id": "20261225-07",
       "category": "sh",
-      "title": "上海公布AI创业配套扶持措施",
-      "summary": "上海12月23日发布AI创业生态建设实施意见及配套措施，市政府网站24日报道，符合条件的OPC初创企业可获每月最高5000元、累计最高5万元的AI词元补贴，具体以政策及办理条件为准。",
+      "title": "上海周末迎来寒潮级降温",
+      "summary": "上海气象部门12月24日表示，25日至26日将出现明显大风降温，26日及27日早晨市区预计降至零下2至零下1摄氏度，郊区可能出现冰冻；请关注实时天气及道路状况。",
+      "source": "澎湃新闻／上海天气发布",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34776049"
+    },
+    {
+      "id": "20261225-08",
+      "category": "sh",
+      "title": "上海网约车与巡游出租车统一管理新政进展",
+      "summary": "上海市政府网站12月24日报道，自12月20日新修订出租汽车条例施行后，在线合规运力逐步回升，相关部门将加强高峰时段及交通枢纽的运力调配，并督促平台优化派单。",
       "source": "上海市人民政府／解放日报",
-      "url": "https://www.shanghai.gov.cn/nw4411/20261224/d57285f74323437baf8964857860584c.html"
+      "url": "https://www.shanghai.gov.cn/nw4411/20261224/8051b87be5784c64a72487bee5167cb1.html"
     },
     {
-      "id": "20261224-05",
-      "category": "sh",
-      "title": "上海博物馆东馆延长开放时间",
-      "summary": "12月23日至2027年1月3日，上海博物馆东馆开放日延长至21点，20点停止入场，周二闭馆；12月24日18:30至20:30（上海时间）还有八大山人展线上导赏。",
-      "source": "上观新闻／上海博物馆",
-      "url": "https://www.shobserver.cn/sgh/detail?id=4116842"
-    },
-    {
-      "id": "20261224-07",
+      "id": "20261225-09",
       "category": "shfood",
-      "title": "虹桥新天地披萨节",
-      "summary": "12月23日至2027年1月3日，闵行区申长路688号虹桥新天地举办披萨节，汇聚19个披萨品牌，并计划举办大型披萨免费分享活动，具体安排以主办方为准。",
+      "title": "前滩巧克力市集本周末再开放",
+      "summary": "12月26日至27日11:00至20:00，浦东前滩公园巷与晶耀前滩继续举办巧克力庆典，汇集超过55个巧克力品牌，并设草莓主题区，提供巧克力草莓串及特色饮品。",
       "source": "上海市人民政府英文网站",
-      "url": "https://english.shanghai.gov.cn/en-Shop-MarketsFairs/20261216/130d11d0f0854fe1b3707c8e96c85977.html"
+      "url": "https://english.shanghai.gov.cn/en-Shop-MarketsFairs/20261216/42beb9567e7e42338f2a2c5826d233ba.html"
     },
     {
-      "id": "20261224-13",
+      "id": "20261225-10",
       "category": "shfood",
-      "title": "静安PAC自在烘焙节今日再开",
-      "summary": "12月24日至27日及2027年1月1日至3日，静安区常德路688号PAC商场举办自在烘焙节，超过45个烘焙摊位参与，包含Mercado 505的流心巴斯克蛋糕等美食。",
+      "title": "黄浦新天地英伦冬日市集",
+      "summary": "12月23日至27日，黄浦区新天地举办英伦主题冬日市集，共有61个摊位，涵盖英式特色食品、饮品及节日用品。",
       "source": "上海市人民政府英文网站",
-      "url": "https://english.shanghai.gov.cn/en-Shop-MarketsFairs/20261216/6969f884b4284f33950d7949fb382505.html"
+      "url": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20261221/f44cf53e95f046978015ad3c1a7c6b2c.html"
     }
   ]
 }
