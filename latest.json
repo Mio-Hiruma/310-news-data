@@ -1,78 +1,78 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "demo": false,
   "items": [
     {
-      "id": "20270101-09",
+      "id": "20270102-01",
       "category": "jp",
-      "title": "元旦日本大雪强风，山形新干线返程或受影响",
-      "summary": "1月1日，日本海一侧多地出现大雪和强风，气象厅提醒至3日注意暴雪、积雪和交通障碍。JR东日本表示，2日山形新干线福岛至新庄区间可能出现延误或停运，返程前请确认最新运行信息。",
-      "source": "共同社（Livedoor新闻）",
-      "url": "https://news.livedoor.com/article/detail/33198765/?from_page=internal"
+      "title": "第103届箱根驿传今日开跑",
+      "summary": "1月2日8时，第103届箱根驿传从东京大手町出发，20所大学参赛，另有关东学生联合队公开参赛；今日为107.5公里去程，明日进行返程比赛。",
+      "source": "日刊体育",
+      "url": "https://www.nikkansports.com/sports/athletics/news/202612240000829.html?mode=all"
     },
     {
-      "id": "20270101-10",
+      "id": "20270102-02",
       "category": "jp",
-      "title": "东京明治神宫发生倒木事故",
-      "summary": "1月1日下午，涩谷区明治神宫参道附近发生倒木事故，5人受伤，均无生命危险。警方正在调查事故经过，节日期间参拜请留意强风及现场引导。",
-      "source": "富士电视台（FNN）",
-      "url": "https://www.fnn.jp/articles/-/1181568"
+      "title": "东京皇居今日举行新年公众参贺",
+      "summary": "日本宫内厅公布，1月2日皇居举行新年一般参贺，公众可于9时30分至14时10分从皇居正门入场，天皇皇后预计分五次亮相，随身行李须接受检查。",
+      "source": "日本宫内厅",
+      "url": "https://www.kunaicho.go.jp/visit/sanga/sanga01.html"
     },
     {
-      "id": "20270101-11",
+      "id": "20270102-03",
       "category": "jp",
-      "title": "日本新年驿站接力赛GMO实现两连冠",
-      "summary": "1月1日，第71届全日本企业长跑接力赛在群马县举行，全程100公里、分7个赛段，GMO互联网集团凭借第五棒黑田朝日等选手的表现夺得冠军，实现两连冠。",
-      "source": "月刊陆上竞技",
-      "url": "https://www.rikujyokyogi.co.jp/archives/227211"
+      "title": "石川轮岛灾害广播推出震后重建特别节目",
+      "summary": "1月1日，能登半岛地震三周年之际，石川县轮岛市临时灾害广播电台播出特别节目，分享东日本大地震灾民及重建参与者的经验，为当地灾后恢复提供借鉴。",
+      "source": "共同社（熊本日日新闻）",
+      "url": "https://kumanichi.com/articles/2074760"
     },
     {
-      "id": "20270101-12",
+      "id": "20270102-04",
       "category": "tokyo",
-      "title": "麻布台Sta.推出新年限定红豆汤",
-      "summary": "港区麻布台Hills的Sta.麻布台推出北海道红豆与白玉糯米团制作的红豆甜汤，含税550日元；活动为12月31日至1月3日，元旦休业，1月2日至3日11时至17时供应，售完即止。",
-      "source": "麻布台Hills官网",
-      "url": "https://www.azabudai-hills.com/whats_on/2027/01/0475.html"
+      "title": "六本木NIRVANA New York新春印度咖喱拼盘",
+      "summary": "港区六本木东京Midtown花园露台1楼的NIRVANA New York于1月2日至11日参加新春美食活动，咖喱拼盘含三种咖喱、烤鸡、馕、米饭及沙拉，含税2980日元；午餐时仅供点选自助餐的顾客。",
+      "source": "东京Midtown官网",
+      "url": "https://www.tokyo-midtown.com/jp/event/8261/"
     },
     {
-      "id": "20270101-13",
+      "id": "20270102-05",
       "category": "tokyo",
-      "title": "后乐园温泉美食：越南炖五花肉河粉",
-      "summary": "文京区东京巨蛋城Spa LaQua五楼的Nha Viet Nam于1月1日至11日推出椰香浓汤炖五花肉河粉，含税1580日元；餐厅位于温泉设施内，另需支付入馆费。",
-      "source": "东京巨蛋城官网",
-      "url": "https://www.tokyo-dome.co.jp/lp/winter-gourmet"
+      "title": "浅草ENGAWA推出新年限定红豆黄油最中饼",
+      "summary": "台东区浅草ENGAWA ASAKUSA于1月1日至11日推出新款红豆黄油最中饼，夹入细红豆沙、黄油及石垣岛天然盐，售价300日元，另有500日元红豆甜汤。",
+      "source": "ENGAWA官方公告",
+      "url": "https://engawa.global/news/16488/"
     },
     {
-      "id": "20270101-14",
+      "id": "20270102-06",
       "category": "sh",
-      "title": "上海口岸2026年出入境超4395万人次",
-      "summary": "1月1日，上海边检公布2026年累计查验出入境人员超过4395.7万人次，同比增长2.4%；浦东、虹桥两大机场累计出入境人员4144.9万人次，连续24年位居全国空港口岸首位。",
-      "source": "澎湃新闻",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34831650"
+      "title": "上海首个滑雪地形公园元旦开放",
+      "summary": "1月1日，临港耀雪冰雪世界开放上海首个滑雪地形公园，长120米、宽15米，增设滑杆、滑箱等设施，面向有进阶需求的中高级滑雪者。",
+      "source": "劳动报",
+      "url": "https://www.51ldb.com/shsldb/sz/content/01a2d06a6bb0c001000066d533acd97d.html"
     },
     {
-      "id": "20270101-15",
+      "id": "20270102-07",
       "category": "sh",
-      "title": "黄浦6471幢老旧住房完成消防设施改造",
-      "summary": "1月1日，上海黄浦发布2026年民生实事进展，全区累计完成6471幢老旧住房的消防设施更新改造，改善老房子的消防安全条件。",
-      "source": "上海黄浦（上观新闻）",
-      "url": "https://www.shobserver.com/sgh/detail?id=4123201"
+      "title": "闵行两大艺术文博特展元旦开幕",
+      "summary": "1月1日，上海海派艺术馆与闵行区博物馆分别推出陈家泠艺术特展及山西两周时期文物特展，展期分别至3月14日、3月28日；后者将展示晋侯苏钟等珍贵文物。",
+      "source": "上观新闻",
+      "url": "https://www.shobserver.cn/staticsg/res/html/web/newsDetail.html?id=1240609"
     },
     {
-      "id": "20270101-16",
+      "id": "20270102-08",
       "category": "shfood",
-      "title": "长宁上生·新所举办草莓主题美食市集",
-      "summary": "长宁区延安西路1262号上生·新所于12月31日至1月3日举办漫步芭菲节，集结60家店铺，供应草莓芭菲、草莓蛋糕和创意烘焙等，现场直接参与，售价以各摊位为准。",
-      "source": "上海长宁（上观新闻）",
-      "url": "https://www.shobserver.com/sgh/detail?id=4122579"
+      "title": "嘉定中信泰富万达首届面包节",
+      "summary": "嘉定区中信泰富万达广场1号、3号门外广场举办面包节，12月31日至1月3日22时，40余家品牌提供可颂、贝果、碱水面包和抹茶烘焙等，售价以现场为准。",
+      "source": "上海嘉定（澎湃号·政务）",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34832558"
     },
     {
-      "id": "20270101-17",
+      "id": "20270102-09",
       "category": "shfood",
-      "title": "普陀绿地缤纷城元旦火锅节",
-      "summary": "普陀区曹杨路2033号绿地缤纷城于1月1日至10日举办元旦缤纷火锅节，现场消费可参与试吃券及打卡礼活动，具体优惠和价格以商场现场规则为准。",
-      "source": "上海市政府官网（普陀文旅）",
-      "url": "https://www.shanghai.gov.cn/nw17239/20261229/d4a71a4be65343d98804efde7280e503.html"
+      "title": "闵行马桥旭初农家菜推荐",
+      "summary": "1月1日上海闵行发布本地农家菜推荐，马桥旭初农家菜主打白切鸡、白切羊肉及白切猪肚组成的马桥三白，也有草头饼和油豆腐塞肉等特色菜，价格及节日营业情况请以门店为准。",
+      "source": "今日闵行（上观新闻）",
+      "url": "https://www.shobserver.cn/sgh/detail?id=4123160"
     }
   ]
 }
