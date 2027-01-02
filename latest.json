@@ -3,76 +3,76 @@
   "demo": false,
   "items": [
     {
-      "id": "20270102-01",
+      "id": "20270102-10",
       "category": "jp",
-      "title": "第103届箱根驿传今日开跑",
-      "summary": "1月2日8时，第103届箱根驿传从东京大手町出发，20所大学参赛，另有关东学生联合队公开参赛；今日为107.5公里去程，明日进行返程比赛。",
-      "source": "日刊体育",
-      "url": "https://www.nikkansports.com/sports/athletics/news/202612240000829.html?mode=all"
-    },
-    {
-      "id": "20270102-02",
-      "category": "jp",
-      "title": "东京皇居今日举行新年公众参贺",
-      "summary": "日本宫内厅公布，1月2日皇居举行新年一般参贺，公众可于9时30分至14时10分从皇居正门入场，天皇皇后预计分五次亮相，随身行李须接受检查。",
-      "source": "日本宫内厅",
-      "url": "https://www.kunaicho.go.jp/visit/sanga/sanga01.html"
-    },
-    {
-      "id": "20270102-03",
-      "category": "jp",
-      "title": "石川轮岛灾害广播推出震后重建特别节目",
-      "summary": "1月1日，能登半岛地震三周年之际，石川县轮岛市临时灾害广播电台播出特别节目，分享东日本大地震灾民及重建参与者的经验，为当地灾后恢复提供借鉴。",
+      "title": "日航羽田行李系统故障，12个国内航班取消",
+      "summary": "1月2日，日本航空羽田机场行李托运及输送系统出现故障，14时过后恢复；截至15时，已有12个国内航班取消，另有航班延误，出行前请确认航班动态。",
       "source": "共同社（熊本日日新闻）",
-      "url": "https://kumanichi.com/articles/2074760"
+      "url": "https://www.kumanichi.com/articles/2074877"
     },
     {
-      "id": "20270102-04",
+      "id": "20270102-11",
+      "category": "jp",
+      "title": "JR东日本计划整合三大车站荞麦面品牌",
+      "summary": "据1月2日报道，JR东日本拟于2030年前后将「そばいち」「いろり庵きらく」「いろり庵きらくそば」三大品牌统一为「そばいち」，以应对铁路客流减少并改善经营。",
+      "source": "共同社（熊本日日新闻）",
+      "url": "https://www.kumanichi.com/articles/2074842"
+    },
+    {
+      "id": "20270102-12",
+      "category": "jp",
+      "title": "青森八户发现本季第8起疑似高致病性禽流感",
+      "summary": "1月2日，日本农林水产省通报青森县八户市一处饲养约42.2万只蛋鸡的农场发现疑似病例，农场已暂停相关家禽转移，农林水产省将确认后续防疫措施。",
+      "source": "日本农林水产省",
+      "url": "https://www.maff.go.jp/j/press/syouan/douei/270102.html"
+    },
+    {
+      "id": "20270102-13",
       "category": "tokyo",
-      "title": "六本木NIRVANA New York新春印度咖喱拼盘",
-      "summary": "港区六本木东京Midtown花园露台1楼的NIRVANA New York于1月2日至11日参加新春美食活动，咖喱拼盘含三种咖喱、烤鸡、馕、米饭及沙拉，含税2980日元；午餐时仅供点选自助餐的顾客。",
-      "source": "东京Midtown官网",
-      "url": "https://www.tokyo-midtown.com/jp/event/8261/"
+      "title": "虎之门AM STRAM GRAM推出羊年限定甜挞",
+      "summary": "港区虎之门Hills Station Tower地下2层T-MARKET的AM STRAM GRAM将于1月3日至8日出售羊造型甜挞及初梦甜挞，分别为960及1000日元，初梦款搭配柚子果酱、抹茶慕斯和芝士；仅外带，可预约，售完即止。",
+      "source": "森大厦官方公告（PR TIMES）",
+      "url": "https://prtimes.com/main/html/rd/p/000000459.000048109.html"
     },
     {
-      "id": "20270102-05",
+      "id": "20270102-14",
       "category": "tokyo",
-      "title": "浅草ENGAWA推出新年限定红豆黄油最中饼",
-      "summary": "台东区浅草ENGAWA ASAKUSA于1月1日至11日推出新款红豆黄油最中饼，夹入细红豆沙、黄油及石垣岛天然盐，售价300日元，另有500日元红豆甜汤。",
-      "source": "ENGAWA官方公告",
-      "url": "https://engawa.global/news/16488/"
+      "title": "银座三越飄香推出新春川菜套餐",
+      "summary": "中央区银座三越店的川菜馆飄香在1月2日至3日供应含税6980日元的新春口福套餐，包括三款前菜、黑醋咕咾肉等，主食可选鸡汤面或无汁担担面；午晚餐均可预约，以剩余席位为准。",
+      "source": "飄香官方预约页（TableCheck）",
+      "url": "https://www.tablecheck.com/ja/shops/piao-xiang-ginza/reserve?num_people=2&start_date=2026-12-23"
     },
     {
-      "id": "20270102-06",
+      "id": "20270102-15",
       "category": "sh",
-      "title": "上海首个滑雪地形公园元旦开放",
-      "summary": "1月1日，临港耀雪冰雪世界开放上海首个滑雪地形公园，长120米、宽15米，增设滑杆、滑箱等设施，面向有进阶需求的中高级滑雪者。",
-      "source": "劳动报",
-      "url": "https://www.51ldb.com/shsldb/sz/content/01a2d06a6bb0c001000066d533acd97d.html"
+      "title": "上海2026年电影票房居全国城市首位",
+      "summary": "1月2日公布的报道显示，上海2026年电影票房达19.28亿元，位居全国城市第一；上海出品的《飞驰人生3》和《欢迎来龙餐馆》分列全国年度单片票房前两位。",
+      "source": "上海市政府官网（解放日报）",
+      "url": "https://www.shanghai.gov.cn/nw4411/20270102/db9cf697828149158b31df4b946300ff.html"
     },
     {
-      "id": "20270102-07",
+      "id": "20270102-16",
       "category": "sh",
-      "title": "闵行两大艺术文博特展元旦开幕",
-      "summary": "1月1日，上海海派艺术馆与闵行区博物馆分别推出陈家泠艺术特展及山西两周时期文物特展，展期分别至3月14日、3月28日；后者将展示晋侯苏钟等珍贵文物。",
-      "source": "上观新闻",
-      "url": "https://www.shobserver.cn/staticsg/res/html/web/newsDetail.html?id=1240609"
+      "title": "上海大歌剧院举办元旦迎新艺术活动",
+      "summary": "据1月2日报道，上海大歌剧院于元旦举行登高、剧院参观及新年音乐会，三大演艺空间在活动中向公众开放，并配套歌剧艺术展及木偶巡游。",
+      "source": "上海市政府官网（解放日报）",
+      "url": "https://www.shanghai.gov.cn/nw4411/20270102/c7e034f0f07f447c820f1493ef0990ac.html"
     },
     {
-      "id": "20270102-08",
+      "id": "20270102-17",
       "category": "shfood",
-      "title": "嘉定中信泰富万达首届面包节",
-      "summary": "嘉定区中信泰富万达广场1号、3号门外广场举办面包节，12月31日至1月3日22时，40余家品牌提供可颂、贝果、碱水面包和抹茶烘焙等，售价以现场为准。",
-      "source": "上海嘉定（澎湃号·政务）",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34832558"
+      "title": "闵行浦锦新开老头儿杭帮菜",
+      "summary": "据1月1日浦锦街道发布的信息，闵行欢乐水岸1楼的老头儿杭帮菜已开业，主营杭州风味菜肴；具体菜单、价格及节日营业时间以门店公布为准。",
+      "source": "澎湃新闻·澎湃号政务",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34832228"
     },
     {
-      "id": "20270102-09",
+      "id": "20270102-18",
       "category": "shfood",
-      "title": "闵行马桥旭初农家菜推荐",
-      "summary": "1月1日上海闵行发布本地农家菜推荐，马桥旭初农家菜主打白切鸡、白切羊肉及白切猪肚组成的马桥三白，也有草头饼和油豆腐塞肉等特色菜，价格及节日营业情况请以门店为准。",
-      "source": "今日闵行（上观新闻）",
-      "url": "https://www.shobserver.cn/sgh/detail?id=4123160"
+      "title": "虹口上海音乐谷冬日美食街市即将收官",
+      "summary": "虹口上海音乐谷辽宁路、柘皋路沿线的旋外之音冬日街市持续至1月3日，汇集美食摊位、手作及现场音乐；末日开放时间为12时至21时，须通过美团、抖音等平台购票，票价以平台为准。",
+      "source": "上海市政府官网",
+      "url": "https://www.shanghai.gov.cn/nw17239/20261225/62afefa33ebf446fa2e33904d519babd.html"
     }
   ]
 }
